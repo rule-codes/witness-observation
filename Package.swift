@@ -14,7 +14,7 @@ let package = Package(
     products: [
         .library(
             name: "Witness Observation",
-            targets: ["WitnessObservation"]
+            targets: ["Witness Observation"]
         )
     ],
     dependencies: [
@@ -22,7 +22,7 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "WitnessObservation",
+            name: "Witness Observation",
             dependencies: [
                 .product(name: "Witnesses", package: "witnesses")
             ]
